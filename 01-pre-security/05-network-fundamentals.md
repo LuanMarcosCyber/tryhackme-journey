@@ -56,3 +56,43 @@
 ![Print da Sala](../images/intro-to-lan-complete.jpg)
 
 ---
+### OSI Model ✅
+
+**Data:** 28/11/2026
+
+**O que aprendi:**
+- Revisei o **Modelo OSI** (Open Systems Interconnection), a estrutura de 7 camadas que padroniza como os dispositivos de rede enviam, recebem e interpretam dados.
+- Entendi o funcionamento de cada camada de baixo para cima:
+  - **Physical (1):** O hardware e os sinais elétricos (0s e 1s).
+  - **Data Link (2):** Endereçamento físico usando o MAC Address da placa de rede (NIC).
+  - **Network (3):** Roteamento e endereçamento lógico (IP), decidindo o melhor caminho para os dados.
+  - **Transport (4):** Controle de transmissão, com foco na diferença entre **TCP** (garante a entrega e a ordem, ideal para e-mails e downloads) e **UDP** (rápido, mas não garante a entrega, ideal para vídeos e jogos).
+  - **Session (5):** Criação, gerenciamento e encerramento das conexões (sessões) entre os dispositivos.
+  - **Presentation (6):** Atua como tradutora, padronizando formatos de dados (como criptografia para HTTPS) para que sistemas diferentes se entendam.
+  - **Application (7):** A camada mais próxima do usuário, onde rodam os protocolos (HTTP, DNS, FTP) e as interfaces gráficas.
+
+**Dificuldade:** A sala foi ótima e sem grandes dificuldades. Foi excelente para relembrar e consolidar como a comunicação em rede funciona na prática.
+
+**Lição-chave:** O Modelo OSI é o mapa definitivo das redes. Ele permite isolar problemas: se um site não abre, o analista pode ir testando camada por camada (o cabo está conectado? o IP está correto? o firewall bloqueou a porta?) para encontrar a falha de forma estruturada, além de entender em qual camada as vulnerabilidades e ataques estão ocorrendo.
+
+![Print da Sala](../images/osi-model-complete.jpg)
+
+---
+### Packets & Frames ✅
+
+**Data:** 01/12/2026
+
+**O que aprendi:**
+- Diferenciei o que é um **Pacote** e o que é um **Frame**: o pacote pertence à Camada 3 (Rede) e contém os endereços IP (origem/destino); o frame pertence à Camada 2 (Enlace de Dados) e encapsula o pacote adicionando os endereços MAC físicos.
+- Compreendi o conceito de **Encapsulamento**, onde as informações vão sendo "embrulhadas" com novos cabeçalhos à medida que descem as camadas do modelo OSI.
+- Estudei a fundo o **TCP (Transmission Control Protocol)**, entendendo que ele é *connection-based*, ou seja, garante que os dados cheguem íntegros e na ordem correta.
+- Analisei o **Three-way Handshake** (SYN, SYN/ACK, ACK) para estabelecer uma conexão, e o processo de encerramento seguro da conexão usando pacotes FIN e ACK.
+- Entendi a função de cabeçalhos importantes do TCP, como *Source/Destination Port* (portas de comunicação), *Sequence Number* (ordem dos dados) e *Checksum* (verificação de integridade).
+
+**Dificuldade:** O ponto principal foi realmente fixar a diferença entre o pacote e o frame, mas as ilustrações e analogias ajudaram bastante a entender o processo de encapsulamento e o handshake.
+
+**Lição-chave:** O TCP é a base da internet confiável. Saber como funciona a sua comunicação (especialmente o Three-way Handshake e o uso de flags) é vital na segurança. Por exemplo, entender esse fluxo permite identificar ataques de *SYN Flood* (negação de serviço) ou farejar pacotes em uma rede para ver se uma conexão foi estabelecida de forma suspeita.
+
+![Print da Sala](../images/packets-and-frames-complete.jpg)
+
+---
