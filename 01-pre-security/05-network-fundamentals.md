@@ -1,8 +1,8 @@
 # Module 5: Network Fundamentals
 
-**Status do Módulo:** Em Andamento ⌛
+**Status do Módulo:** Concluido ✅
 
-**Período:** 24/11/2026 - A finalizar
+**Período:** 24/11/2026 - 03/12/2026
 
 [← Voltar ao README](../README.md)
 
