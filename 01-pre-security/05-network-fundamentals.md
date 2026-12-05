@@ -14,9 +14,9 @@
 |---|---|
 | What is Networking? | 24/11/2026  |
 | Intro to Lan | 25/11/2026   |
-| OSI Model | ⌚ A Concluir  |
-| Packets & Frames | ⌚ A Concluir |
-| Extending Your Network | ⌚ A Concluir   |
+| OSI Model | 01/12/2026 |
+| Packets & Frames | 02/12/2026 |
+| Extending Your Network | 03/12/2026   |
 
 ---
 ### What is Networking ✅
@@ -94,5 +94,40 @@
 **Lição-chave:** O TCP é a base da internet confiável. Saber como funciona a sua comunicação (especialmente o Three-way Handshake e o uso de flags) é vital na segurança. Por exemplo, entender esse fluxo permite identificar ataques de *SYN Flood* (negação de serviço) ou farejar pacotes em uma rede para ver se uma conexão foi estabelecida de forma suspeita.
 
 ![Print da Sala](../images/packets-and-frames-complete.jpg)
+
+---
+### Extending Your Network ✅
+
+**Data:** 03/12/2026
+
+**O que aprendi:**
+- Compreendi o **Port Forwarding**: como configurar o roteador para abrir uma "porta" e permitir que dispositivos de fora da rede local (Internet) acessem um serviço interno (como um servidor web).
+- Entendi os conceitos de **Firewall**: como ele atua como um segurança na portaria (examinando o tráfego) e a diferença entre firewalls *Stateful* (que olham o contexto da conexão inteira) e *Stateless* (que olham apenas pacotes individuais).
+- Diferenciei o funcionamento dos principais dispositivos: **Routers** (atuam na Camada 3, roteando pacotes entre redes) e **Switches** (que podem ser de Camada 2, entregando frames via MAC, ou de Camada 3, roteando via IP).
+- Aprendi sobre **VLANs** (Virtual LANs), que permitem separar redes logicamente dentro do mesmo switch físico (ex: departamento de Vendas e Contabilidade), aumentando a segurança e organização.
+- Compreendi a tecnologia **VPN (Virtual Private Network)**, que cria um túnel seguro e criptografado para transitar dados pela internet (muito usado para privacidade e para conectar filiais, além do próprio TryHackMe).
+- Pratiquei em simuladores de rede, enviando pacotes e configurando regras de firewall para bloquear tráfego malicioso.
+
+**Dificuldade:** A sala tem muitos conceitos densos e diferentes. Demorei um pouco para entender como o **Port Forwarding** se aplica na prática hoje em dia, pois eu não conseguia visualizar a necessidade real dele no dia a dia, mas depois que a lógica da rede pública x rede privada encaixou, ficou claro.
+
+**Lição-chave:** A infraestrutura de rede moderna é dividida por camadas e dispositivos específicos. Saber onde ficam os "botões de controle" (o Roteador gerencia o tráfego e o port forwarding, o Firewall filtra quem passa, o Switch organiza a rede local e a VPN protege os dados) é essencial para desenhar redes seguras e entender como um atacante pode explorar a má configuração desses equipamentos.
+
+![Print da Sala](../images/extending-your-network-complete.jpg)
+
+---
+---
+
+## 📝 Resumo do Módulo: Networking Fundamentals
+
+Se os módulos anteriores me mostraram como o computador funciona por dentro (Hardware e Software), este módulo me mostrou **como o mundo se conecta**. Foi a base para entender como os dados viajam de um ponto a outro e como as redes são estruturadas.
+
+A linha de raciocínio que construí aqui foi:
+
+1. **O Básico e as Redes Locais (What is Networking e Intro to LAN):** Comecei entendendo o que é uma rede e como os dispositivos se identificam (IP e MAC). Depois, vi como as redes locais (LANs) são desenhadas fisicamente (Topologias Star, Bus, Ring) e aprendi sobre os protocolos que dão vida a elas, como o DHCP (que distribui IPs) e o ARP (que descobre o MAC).
+2. **A Teoria da Comunicação (OSI Model):** Estudei o mapa definitivo da comunicação: as 7 camadas do modelo OSI. Entender essa separação (do cabo físico até a aplicação do usuário) é o que permite isolar problemas de rede e entender onde cada tecnologia atua.
+3. **A Prática (Packets & Frames):** Desci ao detalhe de como a informação é fatiada e "embalada" (encapsulamento). Vi a diferença entre Pacotes (Camada 3, IP) e Frames (Camada 2, MAC) e como o TCP usa o *Three-way Handshake* (SYN, SYN/ACK, ACK) para garantir que os dados cheguem perfeitamente.
+4. **Expandindo e Protegendo (Extending Your Network):** Por fim, vi como as redes crescem e se protegem. Aprendi sobre Port Forwarding (expor serviços para a internet), Firewalls (filtros de tráfego), VLANS (separação lógica) e VPNs (túneis seguros e criptografados).
+
+**Conclusão:** Redes é, sem dúvida, o coração da cibersegurança. Sem entender como o tráfego flui (seja na camada física ou lógica) e como os dispositivos conversam, não é possível defender uma infraestrutura. Saber o que é um roteador, como um firewall toma decisões e como o TCP estabelece conexões me deu a base necessária para, no futuro, analisar pacotes e detectar ataques. Foi um módulo essencial.
 
 ---
