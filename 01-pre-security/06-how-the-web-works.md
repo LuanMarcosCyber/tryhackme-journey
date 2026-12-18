@@ -12,8 +12,8 @@
 
 | Sala | Data |
 |---|---|
-| DNS in detail | ⌚ A Concluir  |
-| HTTP in detail | ⌚ A Concluir  |
+| DNS in detail | 15/12/2026  |
+| HTTP in detail | 17/12/2026  |
 | How Websites Work | ⌚ A Concluir  |
 | Putting it all together | ⌚ A Concluir |
 
@@ -34,3 +34,23 @@
 **Lição-chave:** O DNS é a "agenda telefônica" da internet. Saber como funciona a hierarquia, os tipos de registro e o caminho de uma requisição é essencial para entender a resolução de nomes, fazer troubleshooting de rede e compreender como ataques baseados em DNS (spoofing, cache poisoning) podem explorar configurações incorretas.
 
 ![Print da Sala](../images/dns-in-detail-complete.jpg)
+---
+# HTTP in Detail ✅
+
+**Data:** 05/12/2026
+
+**O que aprendi:**
+- Compreendi a diferença entre **HTTP** (protocolo de comunicação para transferência de dados web, como HTML, imagens e vídeos) e **HTTPS** (versão segura com criptografia, garantindo que os dados não sejam interceptados e que o servidor não seja falsificado).
+- Entendi a estrutura de uma **URL (Uniform Resource Locator)**: *Scheme* (protocolo), *User* (autenticação), *Host/Domain*, *Port* (80 para HTTP, 443 para HTTPS), *Path*, *Query String* (parâmetros extras) e *Fragment* (âncora na página).
+- Aprendi como funciona o ciclo de **Requisição e Resposta HTTP**: envio do método, caminho e versão (ex: `GET / HTTP/1.1`), seguido de cabeçalhos, linha em branco e corpo; e a resposta contendo código de status, cabeçalhos e os dados requisitados.
+- Diferenciei os principais **HTTP Methods**: **GET** (obter dados), **POST** (enviar dados/criar registros), **PUT** (atualizar informações) e **DELETE** (remover registros).
+- Estudei os **HTTP Status Codes**: 100-199 (Informação), 200-299 (Sucesso), 300-399 (Redirecionamento), 400-499 (Erro do cliente) e 500-599 (Erro do servidor), além dos códigos comuns como 200, 201, 301, 400, 401, 403, 404, 405, 500 e 503.
+- Aprendi sobre **Headers** (cabeçalhos): dados extras enviados na requisição (como *Host*, *User-Agent*, *Content-Length*, *Accept-Encoding*) e na resposta (como *Set-Cookie*, *Cache-Control*, *Content-Type*, *Content-Encoding*).
+- Compreendi o uso de **Cookies**: pequenos dados salvos no computador via cabeçalho `Set-Cookie` e reenviados ao servidor nas requisições seguintes para manter autenticação e estado (já que o HTTP é *stateless*).
+- Pratiquei na ferramenta da sala (Task 7) montando requisições reais com métodos GET, POST, PUT e DELETE, passando parâmetros de URL e corpo da requisição.
+
+**Dificuldade:**  O ponto mais difícil foi entender a aplicação prática dos **Common Request Headers** — não ficou 100% claro onde aquilo se aplica no dia a dia. Fica como ponto de atenção para eu reforçar e revisar esse conteúdo.
+
+**Lição-chave:** O HTTP é a base da comunicação na web. Entender URLs, métodos, códigos de status, cabeçalhos e cookies é fundamental para compreender como aplicações web funcionam, fazer troubleshooting de requisições e identificar falhas de segurança (como manipulação de métodos, exposição de headers e falhas de autenticação via cookies).
+
+![Print da Sala](../images/http-in-detail-complete.jpg)
