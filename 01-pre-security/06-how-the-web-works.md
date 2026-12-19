@@ -73,7 +73,7 @@
 
 **Lição-chave:** Todo site é dividido entre front-end e back-end, e o código-fonte no navegador está sempre visível ao usuário. Nunca confiar em dados inseridos pelo usuário e sempre sanitizar as entradas são regras essenciais para evitar vazamento de dados sensíveis e ataques como HTML Injection.
 
-![Print da Sala](images/how-websites-work-complete.jpg)
+![Print da Sala](../images/how-websites-work-complete.jpg)
 ---
 
 # Putting It All Together ✅
@@ -95,7 +95,7 @@
 
 **Lição-chave:** Um site funciona como um conjunto de peças: DNS resolve o endereço, Load Balancers e CDNs otimizam a entrega, Web Servers e Virtual Hosts servem o conteúdo, o Backend gera o dinamismo e o WAF protege tudo. Entender essa arquitetura completa é essencial para visualizar tanto o funcionamento normal da web quanto os pontos que podem ser explorados por atacantes.
 
-![Print da Sala](images/putting-it-all-together-complete.jpg)
+![Print da Sala](../images/putting-it-all-together-complete.jpg)
 ---
 
 ## 📝 Considerações Finais do Módulo
