@@ -117,7 +117,7 @@
 ---
 ---
 
-## 📝 Resumo do Módulo: Networking Fundamentals
+## 📝 Considerações Finais do Módulo
 
 Se os módulos anteriores me mostraram como o computador funciona por dentro (Hardware e Software), este módulo me mostrou **como o mundo se conecta**. Foi a base para entender como os dados viajam de um ponto a outro e como as redes são estruturadas.
 
