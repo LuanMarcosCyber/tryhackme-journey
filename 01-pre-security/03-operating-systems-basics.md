@@ -127,7 +127,7 @@
 
 ---
 
-## 📝 Resumo do módulo
+## 📝 Considerações Finais do Módulo
 
 Este módulo conectou a teoria de hardware do módulo anterior com a camada de software que faz a máquina funcionar.
 
