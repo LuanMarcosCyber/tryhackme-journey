@@ -114,7 +114,7 @@
 
 ---
 
-## 📝 Resumo do Módulo: Software Basics
+## 📝 Considerações Finais do Módulo
 
 Este módulo foi um divisor de águas na minha jornada. Se nos módulos anteriores eu entendi como o hardware funciona e como o Sistema Operacional gerencia a máquina, aqui eu desci um nível para entender **como os dados e o software realmente existem** por baixo dos panos.
 
