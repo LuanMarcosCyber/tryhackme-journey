@@ -97,7 +97,7 @@
 
 ---
 
-## 📝 Resumo do módulo
+## 📝 Considerações Finais do Módulo
 
 Este módulo consolidou como a infraestrutura de TI funciona, do nível mais baixo ao mais alto:
 
