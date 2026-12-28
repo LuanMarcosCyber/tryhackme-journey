@@ -1,8 +1,8 @@
 # Module 6: How The Web Works
 
-**Status do Módulo:** ⌚ A Concluir
+**Status do Módulo:** Concluido ✅
 
-**Período:** -
+**Período:**03/12/2026 - 17/12/2026
 
 [← Voltar ao README](../README.md)
 
