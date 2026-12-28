@@ -4,7 +4,7 @@
 
 **Data:** 12/10/2026
 
-[← Voltar ao README](../../README.md)
+[← Voltar ao README](../README.md)
 
 ---
 
