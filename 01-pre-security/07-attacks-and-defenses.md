@@ -2,7 +2,7 @@
 
 **Status do Módulo:** Concluido ✅
 
-**Período:** 14/12/2026
+**Período:** 14/12/2026 - 27/12/2026
 
 [← Voltar ao README](../README.md)
 
