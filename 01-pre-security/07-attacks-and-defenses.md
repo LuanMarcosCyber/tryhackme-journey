@@ -2,20 +2,18 @@
 
 **Status do Módulo:** Concluido ✅
 
-**Período:** -
+**Período:** 14/12/2026
 
 [← Voltar ao README](../README.md)
-
-c
 
 ## Salas
 
 | Sala | Data |
 |---|---|
-| The CIA Triad | ⌚ A Concluir  |
-| Cryptography Concepts | ⌚ A Concluir  |
-| Become a Hacker | ⌚ A Concluir  |
-| Become a Defender | ⌚ A Concluir |
+| The CIA Triad | Concluido ✅ |
+| Cryptography Concepts | Concluido ✅  |
+| Become a Hacker | Concluido ✅  |
+| Become a Defender | Concluido ✅ |
 ---
 
 # The CIA Triad ✅
@@ -97,13 +95,8 @@ c
 
 ---
 
-## 📝 Resumo do Módulo
+## 📝 Considerações Finais do Módulo
 
-Este módulo fechou a trilha **Pre Security** conectando a teoria fundamental com a prática de ataque e defesa:
+O módulo de Introdução à Cibersegurança fechou a base da trilha conectando os fundamentos à prática ofensiva e defensiva: comecei entendendo os três pilares da **Tríade CIA** (o que realmente protegemos), passei pela **Criptografia** (como garantimos confidencialidade e integridade com cifras simétricas, assimétricas e o modelo híbrido do HTTPS) e cheguei na prática com as salas **Become a Hacker** e **Become a Defender**.
 
-- **The CIA Triad** trouxe o alicerce conceitual: tudo gira em torno de proteger (ou comprometer) **Confidencialidade, Integridade e Disponibilidade**.
-- **Cryptography Concepts** mostrou a ferramenta prática para garantir esses pilares, explicando a diferença entre criptografia **simétrica** (rápida, mas com o problema da distribuição de chaves) e **assimétrica** (resolve a troca de chaves), além de como o **HTTPS** combina as duas com o suporte de certificados digitais.
-- **Become a Hacker** colocou a mão na massa pela ótica do atacante: enumeração com **Gobuster**, quebra de autenticação com **Hydra** e a mentalidade de encadear pequenas falhas.
-- **Become a Defender** fechou o ciclo pela ótica da **Blue Team**: mapear a infraestrutura antes de proteger, entender a cadeia de ataque e aplicar defesa em camadas.
-
-Foi uma transição perfeita: entendemos o que protegemos, como protegemos e como os dois lados (ofensivo e defensivo) pensam. Com isso, a base da trilha Pre Security está consolidada e pronta para os próximos passos.
+Mesmo com alguns conceitos novos para fixar — como a diferença na prática entre criptografia simétrica e assimétrica e o primeiro contato com ferramentas reais como Gobuster e Hydra — a curva de aprendizado foi bem gratificante. O ponto mais marcante foi enxergar os dois lados da moeda: entender como um atacante enumera e explora falhas, e como o defensor precisa primeiro conhecer e mapear o ambiente antes de aplicar proteções em camadas. Agora sigo com uma visão muito mais clara de como a segurança funciona de ponta a ponta e pronto para os próximos desafios.
